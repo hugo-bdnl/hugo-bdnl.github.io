@@ -1,0 +1,47 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>F Architecture</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F7FB;--ink:#0B2545;--ac:#1D6FD8;--ln:#C5D2E5;--mut:#51627E;--ok:#0E8A5F;--card:#fff}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--ink);font:400 17px/1.6 'IBM Plex Sans',sans-serif;
+background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:48px 48px;background-position:-1px -1px}
+.w{max-width:1200px;margin:0 auto;padding:0 40px}
+.top{background:var(--ink);color:#fff;font:500 13px 'IBM Plex Mono';letter-spacing:.04em}.top .w{display:flex;justify-content:space-between;padding:14px 40px}
+.top a{margin-left:26px;color:#b9c8e0}.top .lang{color:#fff;border:1px solid #5f7ba6;padding:2px 10px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;padding:72px 0 56px;align-items:center}
+.tag{font:500 13px 'IBM Plex Mono';color:var(--ac);letter-spacing:.08em;margin-bottom:20px}
+h1{font:600 64px/1.05 'IBM Plex Sans';letter-spacing:-.025em}h1 em{font-style:normal;color:var(--ac)}
+.hero p{margin:24px 0 32px;font-size:20px;color:var(--mut);max-width:520px}
+.btn{display:inline-block;font:500 15px 'IBM Plex Sans';padding:13px 24px;border:1.5px solid var(--ink);margin-right:12px}.b1{background:var(--ink);color:#fff}
+.dia{background:var(--card);border:1px solid var(--ln);padding:22px;box-shadow:6px 6px 0 #dbe5f4}
+.dia .cap{font:500 12px 'IBM Plex Mono';color:var(--mut);margin-bottom:14px;display:flex;justify-content:space-between}
+.lay{display:grid;gap:10px}.row{display:grid;grid-template-columns:90px 1fr;gap:12px;align-items:center}
+.row i{font:500 11px 'IBM Plex Mono';color:var(--mut);font-style:normal;text-transform:uppercase}
+.bx{display:flex;gap:8px}.bx span{flex:1;border:1.5px solid var(--ink);padding:9px 6px;text-align:center;font:500 13px 'IBM Plex Mono';background:#fff}
+.bx .a{background:var(--ac);color:#fff;border-color:var(--ac)}.bx .d{background:#EAF1FB}
+.arr{margin-left:90px;padding-left:12px;color:var(--ac);font:12px 'IBM Plex Mono'}
+h2{font:600 13px 'IBM Plex Mono';letter-spacing:.1em;text-transform:uppercase;color:var(--ac);margin:72px 0 22px;display:flex;align-items:center;gap:14px}h2:after{content:"";flex:1;height:1px;background:var(--ink)}
+.q{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.c{background:var(--card);border:1px solid var(--ink)}.c .hd{display:flex;justify-content:space-between;background:var(--ink);color:#fff;font:500 12px 'IBM Plex Mono';padding:8px 14px}
+.c .b{padding:18px}.c h3{font:600 21px/1.2 'IBM Plex Sans';margin-bottom:12px}
+.c dl{font-size:14.5px;color:var(--mut);display:grid;grid-template-columns:90px 1fr;gap:6px 10px}.c dt{font:500 12px 'IBM Plex Mono';color:var(--ink);padding-top:2px}
+.c .tg{margin-top:14px;font:500 12px 'IBM Plex Mono';color:var(--ac)}
+.st{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--ink);background:#fff}
+.st div{padding:20px;border-right:1px solid var(--ln)}.st div:last-child{border:0}.st b{display:block;font:600 12px 'IBM Plex Mono';color:var(--ac);margin-bottom:8px}.st span{font-size:15px;color:var(--mut)}
+footer{margin:72px 0 36px;font:12px 'IBM Plex Mono';color:var(--mut)}
+</style>
+<div class="top"><div class="w"><span>HB / PORTFOLIO v1.0</span><span><a>projets</a><a>stack</a><a>parcours</a><a>contact</a><a class="lang">FR | EN</a></span></div></div>
+<div class="w">
+<div class="hero"><div><div class="tag">// DÉVELOPPEUR · [RÔLE À DÉFINIR]</div><h1>Hugo Berdinel.<br><em>Des systèmes</em> qui tiennent la charge.</h1><p>Je conçois et développe des applications web fiables, avec des choix d'architecture expliqués.</p><a class="btn b1">Me contacter</a><a class="btn">Télécharger le CV</a></div>
+<div class="dia"><div class="cap"><span>FIG.1 · VUE D'ENSEMBLE</span><span>v1.0</span></div><div class="lay">
+<div class="row"><i>Client</i><div class="bx"><span class="a">React</span><span class="a">TypeScript</span></div></div><div class="arr">↓ REST / JSON</div>
+<div class="row"><i>Services</i><div class="bx"><span>Node</span><span>Java</span><span>Python</span></div></div><div class="arr">↓ SQL</div>
+<div class="row"><i>Données</i><div class="bx"><span class="d">Oracle</span><span class="d">PostgreSQL</span></div></div>
+<div class="row"><i>Outils</i><div class="bx"><span class="d">Git</span><span class="d">Linux</span><span class="d">CI</span></div></div></div></div></div>
+<h2>01 · Réalisations</h2>
+<div class="q">
+<div class="c"><div class="hd"><span>PRJ-01</span><span>LIVRÉ</span></div><div class="b"><h3>Projet exemple un</h3><dl><dt>Contexte</dt><dd>Besoin métier en une ligne.</dd><dt>Décision</dt><dd>Choix technique et pourquoi.</dd><dt>Résultat</dt><dd>Effet mesurable.</dd></dl><div class="tg">REACT · NODE · SQL</div></div></div>
+<div class="c"><div class="hd"><span>PRJ-02</span><span>LIVRÉ</span></div><div class="b"><h3>Projet exemple deux</h3><dl><dt>Contexte</dt><dd>Besoin métier en une ligne.</dd><dt>Décision</dt><dd>Choix technique et pourquoi.</dd><dt>Résultat</dt><dd>Effet mesurable.</dd></dl><div class="tg">JAVA · ORACLE</div></div></div>
+<div class="c"><div class="hd"><span>PRJ-03</span><span>LIVRÉ</span></div><div class="b"><h3>Projet exemple trois</h3><dl><dt>Contexte</dt><dd>Besoin métier en une ligne.</dd><dt>Décision</dt><dd>Choix technique et pourquoi.</dd><dt>Résultat</dt><dd>Effet mesurable.</dd></dl><div class="tg">PYTHON · GIT</div></div></div></div>
+<h2>02 · Domaines de compétence</h2>
+<div class="st"><div><b>FRONT</b><span>React, TypeScript, accessibilité</span></div><div><b>BACK</b><span>Node, Java, API REST</span></div><div><b>DONNÉES</b><span>SQL, Oracle, modélisation</span></div><div><b>OPÉRATIONS</b><span>Git, Linux, livraison</span></div></div>
+<footer>© 2026 · maquette F « Architecture » · contenu d'exemple</footer></div>

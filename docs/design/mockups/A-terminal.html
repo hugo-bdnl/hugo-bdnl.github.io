@@ -1,0 +1,39 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>A Terminal</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0F172A;--card:#1B2336;--fg:#F8FAFC;--mut:#94A3B8;--bd:#334155;--ac:#22C55E}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--fg);font:400 17px/1.6 'IBM Plex Sans',sans-serif}
+.w{max-width:1120px;margin:0 auto;padding:0 32px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:28px 0;font-family:'JetBrains Mono';font-size:14px}
+nav .l{color:var(--ac)}nav a{color:var(--mut);margin-left:28px}nav .lang{border:1px solid var(--bd);padding:4px 10px;border-radius:6px;color:var(--fg)}
+.term{margin-top:56px;background:#0b1222;border:1px solid var(--bd);border-radius:12px;box-shadow:0 0 60px #22c55e14}
+.bar{display:flex;gap:8px;padding:14px 18px;border-bottom:1px solid var(--bd)}.bar i{width:11px;height:11px;border-radius:50%;background:#475569}
+.body{padding:36px 40px;font-family:'JetBrains Mono';font-size:15px}
+.p{color:var(--ac)}.m{color:var(--mut)}
+h1{font:700 64px/1.05 'JetBrains Mono';margin:18px 0 14px;text-shadow:0 0 18px #22c55e55}
+.cur{display:inline-block;width:.55em;height:.95em;background:var(--ac);vertical-align:-.1em;margin-left:6px}
+.sub{font-family:'IBM Plex Sans';font-size:21px;color:#cbd5e1;max-width:640px;margin:0 0 28px}
+.btn{display:inline-block;font:500 15px 'JetBrains Mono';padding:12px 20px;border-radius:8px;margin-right:12px}
+.b1{background:var(--ac);color:#0F172A}.b2{border:1px solid var(--bd);color:var(--fg)}
+h2{font:700 15px 'JetBrains Mono';color:var(--ac);margin:96px 0 24px}h2:before{content:"$ ls ";color:var(--mut)}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:0;overflow:hidden}
+.c .t{font:12px 'JetBrains Mono';color:var(--mut);padding:10px 16px;border-bottom:1px solid var(--bd)}
+.c .b{padding:20px 18px}.c h3{font:600 19px 'JetBrains Mono';margin-bottom:8px}.c p{color:var(--mut);font-size:15px}
+.tags{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}.tags span{font:12px 'JetBrains Mono';color:var(--ac);border:1px solid #22c55e44;padding:2px 8px;border-radius:99px}
+.sk{display:flex;gap:10px;flex-wrap:wrap}.sk span{font:14px 'JetBrains Mono';background:var(--card);border:1px solid var(--bd);padding:8px 14px;border-radius:8px}
+footer{margin:96px 0 40px;color:var(--mut);font:13px 'JetBrains Mono'}
+</style><div class=w>
+<nav><span class=l>~/hugo</span><span><a>projets</a><a>compétences</a><a>parcours</a><a>contact</a><a class=lang>FR | EN</a></span></nav>
+<div class=term><div class=bar><i></i><i></i><i></i></div><div class=body>
+<div><span class=p>$</span> whoami</div>
+<h1>Hugo Berdinel<span class=cur></span></h1>
+<p class=sub>Développeur [rôle à définir]. Je conçois des applications web fiables, de la base de données à l'interface.</p>
+<a class="btn b1">→ Me contacter</a><a class="btn b2">↓ CV (PDF)</a></div></div>
+<h2>projets/</h2>
+<div class=g>
+<div class=c><div class=t>projet-01.md</div><div class=b><h3>Projet exemple 1</h3><p>Problème posé, ton rôle, résultat obtenu en deux lignes.</p><div class=tags><span>React</span><span>Node</span></div></div></div>
+<div class=c><div class=t>projet-02.md</div><div class=b><h3>Projet exemple 2</h3><p>Problème posé, ton rôle, résultat obtenu en deux lignes.</p><div class=tags><span>Java</span><span>SQL</span></div></div></div>
+<div class=c><div class=t>projet-03.md</div><div class=b><h3>Projet exemple 3</h3><p>Problème posé, ton rôle, résultat obtenu en deux lignes.</p><div class=tags><span>Python</span><span>Git</span></div></div></div></div>
+<h2>compétences/</h2><div class=sk><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Java</span><span>SQL</span><span>Git</span><span>Linux</span></div>
+<footer>© 2026 · maquette A « Terminal » · contenu d'exemple</footer></div></html>
